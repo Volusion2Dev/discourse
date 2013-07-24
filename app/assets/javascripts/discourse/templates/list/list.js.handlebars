@@ -5,7 +5,7 @@
     </ul>
 
     {{#if canCreateTopic}}
-      <button class='btn btn-default' {{action createTopic}}><i class='icon icon-plus'></i>{{view.createTopicText}}</button>
+      <button class='btn btn-default' {{action createTopic}}><i class='icon icon-plus'></i>{{createTopicText}}</button>
     {{/if}}
 
     {{#if canEditCategory}}
@@ -21,7 +21,6 @@
 
 <div class="container">
   <div class="row">
-
     <div class="full-width">
       <div id='list-area'>
         {{#if loading}}
@@ -39,7 +38,6 @@
         {{outlet listView}}
       </div>
     </div>
-
   </div>
 </div>
 
