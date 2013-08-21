@@ -1,5 +1,6 @@
 /**
-  A modal view for details of a staff action log record in a modal.
+  A modal view for details of a staff action log record in a modal
+  for when a site customization is created or changed.
 
   @class ChangeSiteCustomizationDetailsView
   @extends Discourse.ModalBodyView
