@@ -301,7 +301,7 @@ GEM
       rspec-support (~> 3.2.0)
     rspec-support (3.2.2)
     rtlit (0.0.5)
-    ruby-openid (2.5.0)
+    ruby-openid (2.9.2)
     ruby-readability (0.7.0)
       guess_html_encoding (>= 0.0.4)
       nokogiri (>= 1.6.0)
