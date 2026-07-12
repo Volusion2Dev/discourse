@@ -1,3 +1,5 @@
+This repository was archived by the owner on May 14, 2025. It is now read-only.
+
 <a href="http://www.discourse.org/">![Logo](images/discourse.png)</a>
 
 Discourse is the 100% open source discussion platform built for the next decade of the Internet. It works as:
